@@ -1,0 +1,6 @@
+node_modules/
+docs/visual-review/qa-stdout.txt
+.impeccable/
+.claude/settings.local.json
+# Capturas de QA pesadas (quedan en local; se regeneran con npm run qa)
+docs/visual-review/**/*.png

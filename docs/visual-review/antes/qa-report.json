@@ -1,0 +1,185 @@
+{
+  "base": "http://localhost:4173/",
+  "date": "2026-11-26T12:00:16.146Z",
+  "viewports": {
+    "390": {
+      "vitals": {
+        "lcp_ms": 204,
+        "lcp_element": "IMG.hero__poster",
+        "cls": 0
+      },
+      "video": {
+        "present": false
+      },
+      "overflow_px": 0,
+      "hero": {
+        "h1Bottom": 310,
+        "ctaBottom": 546,
+        "vh": 844
+      },
+      "axe": [],
+      "console": [],
+      "media_loaded": [
+        "main.css",
+        "hero-umbral-mobile-480.webp",
+        "main.js",
+        "source-serif-4-sub.woff2",
+        "instrument-sans-sub.woff2",
+        "especialidades-doble-lectura-480.webp",
+        "trabajo-lectura-activa-640.webp",
+        "credibilidad-archivo-640.webp",
+        "equipo-mesa-compartida-640.webp"
+      ]
+    },
+    "768": {
+      "vitals": {
+        "lcp_ms": 96,
+        "lcp_element": "IMG.hero__poster",
+        "cls": 0
+      },
+      "video": {
+        "present": false
+      },
+      "overflow_px": 0,
+      "hero": {
+        "h1Bottom": 334,
+        "ctaBottom": 517,
+        "vh": 1024
+      },
+      "axe": [],
+      "console": [],
+      "media_loaded": [
+        "main.css",
+        "hero-umbral-desktop-1120.webp",
+        "main.js",
+        "source-serif-4-sub.woff2",
+        "instrument-sans-sub.woff2",
+        "especialidades-doble-lectura-880.webp",
+        "trabajo-lectura-activa-1200.webp",
+        "credibilidad-archivo-1200.webp",
+        "equipo-mesa-compartida-1200.webp"
+      ]
+    },
+    "1024": {
+      "vitals": {
+        "lcp_ms": 108,
+        "lcp_element": "IMG.hero__poster",
+        "cls": 0
+      },
+      "video": {
+        "present": true,
+        "src": "hero-umbral-luz-1440.webm",
+        "playing": true,
+        "time": 2.5511
+      },
+      "overflow_px": 0,
+      "hero": {
+        "h1Bottom": 314,
+        "ctaBottom": 536,
+        "vh": 768
+      },
+      "axe": [],
+      "console": [],
+      "media_loaded": [
+        "main.css",
+        "hero-umbral-poster-1440.webp",
+        "main.js",
+        "instrument-sans-sub.woff2",
+        "source-serif-4-sub.woff2",
+        "especialidades-doble-lectura-480.webp",
+        "hero-umbral-luz-1440.webm",
+        "trabajo-lectura-activa-1200.webp",
+        "credibilidad-archivo-640.webp",
+        "equipo-mesa-compartida-640.webp",
+        "contacto-luz-400.webp"
+      ]
+    },
+    "1440": {
+      "vitals": {
+        "lcp_ms": 112,
+        "lcp_element": "IMG.hero__poster",
+        "cls": 0
+      },
+      "video": {
+        "present": true,
+        "src": "hero-umbral-luz-1440.webm",
+        "playing": true,
+        "time": 2.7434
+      },
+      "overflow_px": 0,
+      "hero": {
+        "h1Bottom": 436,
+        "ctaBottom": 683,
+        "vh": 900
+      },
+      "axe": [],
+      "console": [],
+      "media_loaded": [
+        "main.css",
+        "hero-umbral-poster-1440.webp",
+        "main.js",
+        "source-serif-4-sub.woff2",
+        "instrument-sans-sub.woff2",
+        "especialidades-doble-lectura-880.webp",
+        "hero-umbral-luz-1440.webm",
+        "trabajo-lectura-activa-1200.webp",
+        "credibilidad-archivo-640.webp",
+        "equipo-mesa-compartida-1200.webp",
+        "contacto-luz-400.webp"
+      ]
+    }
+  },
+  "checks": {
+    "mobileMenu": {
+      "openState": {
+        "expanded": "true",
+        "focused": "Práctica"
+      },
+      "closedState": {
+        "expanded": "false",
+        "focusOnToggle": true
+      },
+      "errors": []
+    },
+    "form": {
+      "preselectedArea": "Contratos y negociación",
+      "emptyErrors": [
+        "Indicá tu nombre y apellido.",
+        "Indicá un correo para poder responderte.",
+        "Contanos brevemente tu consulta.",
+        "Necesitamos tu conformidad con el aviso de privacidad para responderte."
+      ],
+      "focusedAfterInvalid": "f-name",
+      "formatErrors": [
+        "Usá solo números, espacios y los signos + ( ) -.",
+        "Agregá un poco más de contexto (mínimo 20 caracteres).",
+        "Necesitamos tu conformidad con el aviso de privacidad para responderte."
+      ],
+      "success": {
+        "statusVisible": true,
+        "invalidLeft": 0
+      },
+      "errors": [
+        "requestfailed: mailto:consultas@estudioumbral.example?subject=Consulta%20desde%20la%20web%20%C2%B7%20Contratos%20y%20negociaci%C3%B3n&body=Nombre%3A%20Ana%20Prueba%0ACorreo%3A%20ana%40example.com%0ATel%C3%A9fono%3A%20%2B54%2011%205555-5555%0A%C3%81rea%3A%20Contratos%20y%20negociaci%C3%B3n%0A%0ANecesito%20revisar%20un%20contrato%20de%20distribuci%C3%B3n%20antes%20de%20firmarlo%20la%20semana%20pr%C3%B3xima.%0A%0A%E2%80%94%20Conformidad%20con%20el%20aviso%20de%20privacidad%3A%20s%C3%AD net::ERR_ABORTED"
+      ]
+    },
+    "reducedMotion": {
+      "video": false,
+      "hiddenReveals": 0,
+      "errors": []
+    },
+    "noJs": {
+      "sections": 8,
+      "formAction": "mailto:consultas@estudioumbral.example",
+      "errors": []
+    },
+    "videoFailure": {
+      "videoLeft": false,
+      "posterVisible": true,
+      "errors": [
+        "error: Failed to load resource: net::ERR_FAILED",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ]
+    }
+  }
+}

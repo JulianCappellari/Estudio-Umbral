@@ -1,0 +1,9 @@
+# Task Log
+
+| Task ID | Date | Agent | Prompt IDs | Status | Changed paths | Validation | Session |
+|---|---|---|---|---|---|---|---|
+| VIS-20261126-001 | 2026-11-26 | Codex | P-20261126-001 | DONE | visual/ y .ai-memory/ | PASS en recursos y enlaces. NOT_RUN en la landing integrada. | [Sesión](../sessions/2026-11/20261126-VIS-20261126-001.md) |
+| VIS-20261126-002 | 2026-11-26 | Codex | P-20261126-002 | DONE | visual/segunda-pasada/ y .ai-memory/ | PASS en integridad, formatos, decodificación, contraste y enlaces. NOT_RUN en sitio. | [Sesión](../sessions/2026-11/20261126-VIS-20261126-002.md) |
+| WEB-20261126-003 | 2026-11-26 | Claude Code | P-20261126-003 | DONE | site/, docs/, scripts/, package.json, README.md, .claude/launch.json, .gitignore | PASS: axe 0 violaciones (4 viewports), CLS 0, LCP local 84–196 ms, formulario E2E, fallbacks sin JS/video/reduced-motion. NOT_RUN: lector de pantalla, Safari/Firefox, red móvil real. | [Sesión](../sessions/2026-11/20261126-WEB-20261126-003.md) |
+| WEB-20261126-004 | 2026-11-26 | Claude Code | P-20261126-004 | DONE | site/index.html, site/assets/css/main.css, site/assets/js/main.js, site/assets/media/ (3 nuevos), visual/tercera-pasada/, scripts/qa.mjs, scripts/serve.mjs, scripts/prepare-assets.mjs, docs/REDISENO-V2.md, docs/visual-review/, docs/ASSETS.md, docs/DESIGN.md, docs/EXECUTION_EVIDENCE.json, README.md | PASS: axe 0 (4 viewports), CLS 0, LCP local 96–228 ms, overflow 0, fotogramas de escenas 1440/390, reduced-motion, sin JS, formulario E2E. NOT_RUN: Safari/Firefox, lector de pantalla, FPS, red móvil real. | [Sesión](../sessions/2026-11/20261126-WEB-20261126-004.md) |
+| GIT-20261214-001 | 2026-12-14 | Claude Code | P-20261214-001 | DONE | docs/screenshots/, scripts/screenshots.mjs, README.md, package.json, .gitignore | Capturas revisadas visualmente; push verificado contra origin/main. | Sin sesión aparte |

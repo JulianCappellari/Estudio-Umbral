@@ -1,0 +1,454 @@
+{
+  "base": "http://localhost:4174/",
+  "date": "2026-11-26T12:26:43.790Z",
+  "viewports": {
+    "390": {
+      "vitals": {
+        "lcp_ms": 228,
+        "lcp_element": "P.hero__lead",
+        "cls": 0
+      },
+      "video": {
+        "present": false
+      },
+      "overflow_px": 0,
+      "overflow_after_scroll_px": 0,
+      "hero": {
+        "h1Bottom": 397,
+        "ctaBottom": 631,
+        "vh": 844
+      },
+      "axe": [],
+      "console": [],
+      "media_loaded": [
+        "main.css",
+        "hero-umbral-mobile-480.webp",
+        "main.js",
+        "source-serif-4-sub.woff2",
+        "instrument-sans-sub.woff2",
+        "grano-256.webp",
+        "practicas-encastre-480.webp",
+        "trabajo-lectura-activa-640.webp",
+        "credibilidad-archivo-640.webp",
+        "equipo-mesa-compartida-640.webp",
+        "especialidades-doble-lectura-480.webp",
+        "contacto-luz-400.webp"
+      ]
+    },
+    "768": {
+      "vitals": {
+        "lcp_ms": 96,
+        "lcp_element": "P.hero__lead",
+        "cls": 0
+      },
+      "video": {
+        "present": false
+      },
+      "overflow_px": 0,
+      "overflow_after_scroll_px": 0,
+      "hero": {
+        "h1Bottom": 669,
+        "ctaBottom": 878,
+        "vh": 1024
+      },
+      "axe": [],
+      "console": [],
+      "media_loaded": [
+        "main.css",
+        "hero-umbral-desktop-1120.webp",
+        "main.js",
+        "source-serif-4-sub.woff2",
+        "instrument-sans-sub.woff2",
+        "grano-256.webp",
+        "practicas-encastre-880.webp",
+        "trabajo-lectura-activa-1200.webp",
+        "credibilidad-archivo-1200.webp",
+        "equipo-mesa-compartida-1200.webp",
+        "especialidades-doble-lectura-480.webp",
+        "contacto-luz-800.webp"
+      ]
+    },
+    "1024": {
+      "vitals": {
+        "lcp_ms": 104,
+        "lcp_element": "P.hero__lead",
+        "cls": 0
+      },
+      "video": {
+        "present": true,
+        "src": "hero-umbral-luz-1440.webm",
+        "playing": true,
+        "time": 2.518
+      },
+      "overflow_px": 0,
+      "overflow_after_scroll_px": 0,
+      "hero": {
+        "h1Bottom": 422,
+        "ctaBottom": 640,
+        "vh": 768
+      },
+      "axe": [],
+      "console": [],
+      "media_loaded": [
+        "main.css",
+        "hero-umbral-poster-1440.webp",
+        "main.js",
+        "source-serif-4-sub.woff2",
+        "instrument-sans-sub.woff2",
+        "grano-256.webp",
+        "hero-umbral-luz-1440.webm",
+        "practicas-encastre-480.webp",
+        "trabajo-lectura-activa-640.webp",
+        "credibilidad-archivo-640.webp",
+        "equipo-mesa-compartida-640.webp",
+        "especialidades-doble-lectura-480.webp",
+        "contacto-luz-400.webp"
+      ]
+    },
+    "1440": {
+      "vitals": {
+        "lcp_ms": 104,
+        "lcp_element": "P.hero__lead",
+        "cls": 0
+      },
+      "video": {
+        "present": true,
+        "src": "hero-umbral-luz-1440.webm",
+        "playing": true,
+        "time": 2.6484
+      },
+      "overflow_px": 0,
+      "overflow_after_scroll_px": 0,
+      "hero": {
+        "h1Bottom": 520,
+        "ctaBottom": 763,
+        "vh": 900
+      },
+      "axe": [],
+      "console": [],
+      "media_loaded": [
+        "main.css",
+        "hero-umbral-poster-1440.webp",
+        "main.js",
+        "source-serif-4-sub.woff2",
+        "instrument-sans-sub.woff2",
+        "grano-256.webp",
+        "hero-umbral-luz-1440.webm",
+        "practicas-encastre-880.webp",
+        "trabajo-lectura-activa-1200.webp",
+        "credibilidad-archivo-640.webp",
+        "equipo-mesa-compartida-1200.webp",
+        "especialidades-doble-lectura-480.webp",
+        "contacto-luz-800.webp"
+      ]
+    }
+  },
+  "checks": {
+    "mobileMenu": {
+      "openState": {
+        "expanded": "true",
+        "focused": "Práctica"
+      },
+      "closedState": {
+        "expanded": "false",
+        "focusOnToggle": true
+      },
+      "errors": []
+    },
+    "form": {
+      "preselectedArea": "Contratos y negociación",
+      "emptyErrors": [
+        "Indicá tu nombre y apellido.",
+        "Indicá un correo para poder responderte.",
+        "Contanos brevemente tu consulta.",
+        "Necesitamos tu conformidad con el aviso de privacidad para responderte."
+      ],
+      "focusedAfterInvalid": "f-name",
+      "formatErrors": [
+        "Usá solo números, espacios y los signos + ( ) -.",
+        "Agregá un poco más de contexto (mínimo 20 caracteres).",
+        "Necesitamos tu conformidad con el aviso de privacidad para responderte."
+      ],
+      "success": {
+        "statusVisible": true,
+        "invalidLeft": 0
+      },
+      "errors": [
+        "requestfailed: mailto:consultas@estudioumbral.example?subject=Consulta%20desde%20la%20web%20%C2%B7%20Contratos%20y%20negociaci%C3%B3n&body=Nombre%3A%20Ana%20Prueba%0ACorreo%3A%20ana%40example.com%0ATel%C3%A9fono%3A%20%2B54%2011%205555-5555%0A%C3%81rea%3A%20Contratos%20y%20negociaci%C3%B3n%0A%0ANecesito%20revisar%20un%20contrato%20de%20distribuci%C3%B3n%20antes%20de%20firmarlo%20la%20semana%20pr%C3%B3xima.%0A%0A%E2%80%94%20Conformidad%20con%20el%20aviso%20de%20privacidad%3A%20s%C3%AD net::ERR_ABORTED"
+      ]
+    },
+    "scenes": {
+      "390": {
+        "hero": [
+          {
+            "target": 0,
+            "range": 1350,
+            "p": "0.0000",
+            "active": -1,
+            "header": "site-header",
+            "file": "scene-hero-390-000.png"
+          },
+          {
+            "target": 0.35,
+            "range": 1350,
+            "p": "0.3495",
+            "active": -1,
+            "header": "site-header",
+            "file": "scene-hero-390-035.png"
+          },
+          {
+            "target": 0.6,
+            "range": 1350,
+            "p": "0.5998",
+            "active": -1,
+            "header": "site-header is-hidden",
+            "file": "scene-hero-390-060.png"
+          },
+          {
+            "target": 0.85,
+            "range": 1350,
+            "p": "0.8501",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-hero-390-085.png"
+          },
+          {
+            "target": 1,
+            "range": 1350,
+            "p": "0.9997",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-hero-390-100.png"
+          }
+        ],
+        "method": [
+          {
+            "target": 0.05,
+            "range": 711,
+            "p": "0.0496",
+            "active": 0,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-method-390-005.png"
+          },
+          {
+            "target": 0.3,
+            "range": 711,
+            "p": "0.2998",
+            "active": 1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-method-390-030.png"
+          },
+          {
+            "target": 0.55,
+            "range": 711,
+            "p": "0.5501",
+            "active": 2,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-method-390-055.png"
+          },
+          {
+            "target": 0.85,
+            "range": 711,
+            "p": "0.8496",
+            "active": 3,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-method-390-085.png"
+          }
+        ],
+        "threshold": [
+          {
+            "target": 0,
+            "range": 1097,
+            "p": "0.0000",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-threshold-390-000.png"
+          },
+          {
+            "target": 0.4,
+            "range": 1097,
+            "p": "0.5004",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-threshold-390-040.png"
+          },
+          {
+            "target": 0.75,
+            "range": 1097,
+            "p": "0.9889",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-threshold-390-075.png"
+          },
+          {
+            "target": 1,
+            "range": 1097,
+            "p": "1.0000",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-threshold-390-100.png"
+          }
+        ],
+        "manifesto": {
+          "lit": 14,
+          "total": 38,
+          "text": "Un asunto jurídico rara vez es solo jurídico. Detrás hay una"
+        },
+        "thresholdImage": {
+          "complete": true,
+          "naturalWidth": 273
+        },
+        "errors": []
+      },
+      "1440": {
+        "hero": [
+          {
+            "target": 0,
+            "range": 1440,
+            "p": "0.0000",
+            "active": -1,
+            "header": "site-header",
+            "file": "scene-hero-1440-000.png"
+          },
+          {
+            "target": 0.35,
+            "range": 1440,
+            "p": "0.3500",
+            "active": -1,
+            "header": "site-header",
+            "file": "scene-hero-1440-035.png"
+          },
+          {
+            "target": 0.6,
+            "range": 1440,
+            "p": "0.6000",
+            "active": -1,
+            "header": "site-header is-hidden",
+            "file": "scene-hero-1440-060.png"
+          },
+          {
+            "target": 0.85,
+            "range": 1440,
+            "p": "0.8500",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-hero-1440-085.png"
+          },
+          {
+            "target": 1,
+            "range": 1440,
+            "p": "1.0000",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-hero-1440-100.png"
+          }
+        ],
+        "method": [
+          {
+            "target": 0.05,
+            "range": 2880,
+            "p": "0.0501",
+            "active": 0,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-method-1440-005.png"
+          },
+          {
+            "target": 0.3,
+            "range": 2880,
+            "p": "0.3001",
+            "active": 1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-method-1440-030.png"
+          },
+          {
+            "target": 0.55,
+            "range": 2880,
+            "p": "0.5501",
+            "active": 2,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-method-1440-055.png"
+          },
+          {
+            "target": 0.85,
+            "range": 2880,
+            "p": "0.8501",
+            "active": 3,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-method-1440-085.png"
+          }
+        ],
+        "threshold": [
+          {
+            "target": 0,
+            "range": 1170,
+            "p": "0.0000",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-threshold-1440-000.png"
+          },
+          {
+            "target": 0.4,
+            "range": 1170,
+            "p": "0.4995",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-threshold-1440-040.png"
+          },
+          {
+            "target": 0.75,
+            "range": 1170,
+            "p": "0.9888",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-threshold-1440-075.png"
+          },
+          {
+            "target": 1,
+            "range": 1170,
+            "p": "1.0000",
+            "active": -1,
+            "header": "site-header is-hidden is-solid",
+            "file": "scene-threshold-1440-100.png"
+          }
+        ],
+        "manifesto": {
+          "lit": 11,
+          "total": 38,
+          "text": "Un asunto jurídico rara vez es solo jurídico. Detrás hay una"
+        },
+        "thresholdImage": {
+          "complete": true,
+          "naturalWidth": 518
+        },
+        "errors": []
+      }
+    },
+    "heroFocus": {
+      "scrollY": 0,
+      "ctaOpacity": "1"
+    },
+    "reducedMotion": {
+      "motionClass": false,
+      "heroHeight": 900,
+      "methodHeight": 1244,
+      "thresholdP": "1",
+      "stepsVisible": 4,
+      "video": false,
+      "hiddenReveals": 0,
+      "errors": []
+    },
+    "noJs": {
+      "sections": 9,
+      "formAction": "mailto:consultas@estudioumbral.example",
+      "errors": []
+    },
+    "videoFailure": {
+      "videoLeft": false,
+      "posterVisible": true,
+      "errors": [
+        "error: Failed to load resource: net::ERR_FAILED",
+        "error: Failed to load resource: net::ERR_FAILED"
+      ]
+    }
+  }
+}

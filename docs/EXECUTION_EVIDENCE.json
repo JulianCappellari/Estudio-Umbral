@@ -1,0 +1,219 @@
+{
+  "suite_version": "2.3.2",
+  "project_type": "landing",
+  "experience_mode": "showcase",
+  "capabilities": {
+    "has_ui": true,
+    "has_api_or_storage": false,
+    "creative_showcase": true,
+    "uses_gsap_plugins": false,
+    "uses_webgl": false,
+    "has_generated_assets": true,
+    "has_narrative_motion": true,
+    "selects_component_base": false
+  },
+  "skills_read": [
+    {
+      "name": "project-architect",
+      "references": [
+        "routing.md",
+        "workflow-and-gates.md",
+        "security-and-autonomy.md",
+        "fidelity-contract.md",
+        "execution-evidence.md"
+      ]
+    },
+    {
+      "name": "product-engineering",
+      "references": [
+        "product-and-mvp.md",
+        "architecture-and-stack.md"
+      ]
+    },
+    {
+      "name": "premium-ux-ui",
+      "references": [
+        "design-principles.md",
+        "creative-quality-bar.md"
+      ]
+    },
+    {
+      "name": "creative-motion",
+      "references": [
+        "motion-choice.md",
+        "creative-showcase-protocol.md"
+      ]
+    },
+    {
+      "name": "visual-production",
+      "references": [
+        "asset-pipelines.md",
+        "asset-checklist.md",
+        "availability-and-asset-policy.md"
+      ]
+    },
+    {
+      "name": "quality-security",
+      "references": [
+        "verification-gates.md",
+        "security-review.md",
+        "visual-acceptance.md",
+        "performance-gates.md",
+        "visual-quality-rubric.md"
+      ]
+    },
+    {
+      "name": "iteration WEB-20261126-004",
+      "references": [
+        "project-architect/references/routing.md",
+        "premium-ux-ui/references/creative-quality-bar.md",
+        "creative-motion/references/motion-choice.md",
+        "creative-motion/references/creative-showcase-protocol.md",
+        "visual-production/references/asset-checklist.md",
+        "visual-production/references/asset-pipelines.md (A)",
+        "quality-security/SKILL.md",
+        "quality-security/references/visual-quality-rubric.md"
+      ]
+    }
+  ],
+  "artifacts": {
+    "product": "docs/PRODUCT.md",
+    "design": "docs/DESIGN.md",
+    "storyboard": "docs/REDISENO-V2.md",
+    "redesign": "docs/REDISENO-V2.md"
+  },
+  "decisions": {
+    "visual_pipeline": "A",
+    "visual_production": "Pipeline A acotado: recursos producidos por Codex (ImageGen + FFmpeg) integrados sin modificar; un plano de video pre-renderizado con poster, sin secuencia por scroll. Derivados copiados por scripts/prepare-assets.mjs; fuentes OFL subset con fontTools.",
+    "art_direction": "Concepto: el umbral, una abertura de luz entre dos planos de piedra = el paso de la incertidumbre a la decisión informada. Protagonista: la abertura del hero; firma: la ranura vertical (marcadores, revelado de imágenes, hover, logotipo).",
+    "stack": "HTML/CSS/JS estático sin dependencias de runtime",
+    "art_direction_v2": "«Cruzar el umbral»: recorrido único desde la abertura del hero (push-in y luz que inunda) hasta una abertura final que se abre hacia el contacto. Momentos: apertura, cuatro pasos, umbral final; manifiesto a contraluz.",
+    "motion_v2": "JS vanilla + CSS: position sticky y variables --p por requestAnimationFrame; sin scrolljacking ni dependencias; .motion solo con JS y sin reduced-motion. GSAP, Lenis y WebGL descartados con motivo en REDISENO-V2.md."
+  },
+  "visual_review": {
+    "captures": [
+      "docs/visual-review/hero-390.png",
+      "docs/visual-review/hero-768.png",
+      "docs/visual-review/hero-1024.png",
+      "docs/visual-review/hero-1440.png",
+      "docs/visual-review/full-390.png",
+      "docs/visual-review/full-768.png",
+      "docs/visual-review/full-1024.png",
+      "docs/visual-review/full-1440.png",
+      "docs/visual-review/menu-390.png",
+      "docs/visual-review/form-errors-1440.png",
+      "docs/visual-review/form-success-1440.png",
+      "docs/visual-review/nojs-390.png",
+      "docs/visual-review/reduced-1440-hero.png",
+      "docs/visual-review/reduced-1440-full.png",
+      "docs/visual-review/antes-despues-hero-1440.png",
+      "docs/visual-review/antes-despues-hero-390.png",
+      "docs/visual-review/antes-despues-full-1440.png"
+    ],
+    "motion_frames": [
+      "docs/visual-review/intro-1440-a.png",
+      "docs/visual-review/intro-1440-b.png",
+      "docs/visual-review/intro-1440-c.png",
+      "docs/visual-review/scene-hero-1440-000.png",
+      "docs/visual-review/scene-hero-1440-035.png",
+      "docs/visual-review/scene-hero-1440-060.png",
+      "docs/visual-review/scene-hero-1440-085.png",
+      "docs/visual-review/scene-hero-1440-100.png",
+      "docs/visual-review/scene-method-1440-005.png",
+      "docs/visual-review/scene-method-1440-030.png",
+      "docs/visual-review/scene-method-1440-055.png",
+      "docs/visual-review/scene-method-1440-085.png",
+      "docs/visual-review/scene-threshold-1440-000.png",
+      "docs/visual-review/scene-threshold-1440-040.png",
+      "docs/visual-review/scene-threshold-1440-075.png",
+      "docs/visual-review/scene-threshold-1440-100.png",
+      "docs/visual-review/scene-hero-390-000.png",
+      "docs/visual-review/scene-hero-390-035.png",
+      "docs/visual-review/scene-hero-390-060.png",
+      "docs/visual-review/scene-hero-390-085.png",
+      "docs/visual-review/scene-hero-390-100.png",
+      "docs/visual-review/scene-method-390-005.png",
+      "docs/visual-review/scene-method-390-030.png",
+      "docs/visual-review/scene-method-390-055.png",
+      "docs/visual-review/scene-method-390-085.png",
+      "docs/visual-review/scene-threshold-390-000.png",
+      "docs/visual-review/scene-threshold-390-040.png",
+      "docs/visual-review/scene-threshold-390-075.png",
+      "docs/visual-review/scene-threshold-390-100.png"
+    ],
+    "rounds": 3,
+    "blockers_open": 0,
+    "quality_issues_open": [
+      "D10 FPS sin medir",
+      "Material real de la firma pendiente (retratos, datos, compromisos)",
+      "Hero a 1672 px de ancho: suave en pantallas 2x"
+    ]
+  },
+  "scope_exclusions": [
+    "No existe API ni almacenamiento: el formulario compone un mailto en el navegador y no envía datos a ningún servidor",
+    "Sin despliegue ni dominio: cabeceras de seguridad HTTP (frame-ancestors, HSTS) quedan para el hosting"
+  ],
+  "checks": [
+    {
+      "name": "build",
+      "status": "PASS",
+      "evidence": "npm run prepare-assets: 20 medios + 2 fuentes subset (WEB-20261126-004); node --check main.js, qa.mjs, serve.mjs"
+    },
+    {
+      "name": "typecheck",
+      "status": "NOT_RUN",
+      "evidence": "No aplica: proyecto sin TypeScript"
+    },
+    {
+      "name": "visual-inspection",
+      "status": "PASS",
+      "evidence": "npm run qa: 390/768/1024/1440, overflow 0 px antes y después del scroll, consola limpia"
+    },
+    {
+      "name": "visual-quality",
+      "status": "PASS",
+      "evidence": "docs/visual-review/REVIEW.md: S1–S12, 3 rondas, 0 bloqueantes; antes/después"
+    },
+    {
+      "name": "motion-review",
+      "status": "PASS",
+      "evidence": "docs/visual-review/REVIEW.md: fotogramas de apertura, push-in, contraluz, método y umbral en 1440 y 390; D1–D9 cumple; D10 NOT_RUN"
+    },
+    {
+      "name": "accessibility",
+      "status": "PASS",
+      "evidence": "axe-core WCAG 2.x A/AA: 0 violaciones en 4 viewports; foco de teclado en hero tras avanzar → scrollY 0; reduced-motion con layout estático completo. Lector de pantalla NOT_RUN"
+    },
+    {
+      "name": "performance",
+      "status": "PASS",
+      "evidence": "Chrome local sin throttling: LCP 96–228 ms, CLS 0. Red/dispositivo móvil real y FPS NOT_RUN"
+    },
+    {
+      "name": "security-review",
+      "status": "PASS",
+      "evidence": "CSP sin cambios (script/style 'self'); las escenas usan CSSOM (permitido por CSP) y funcionan en contextos QA sin bypassCSP; sin dependencias nuevas"
+    },
+    {
+      "name": "e2e-form",
+      "status": "PASS",
+      "evidence": "qa-report.json checks.form"
+    },
+    {
+      "name": "fallbacks",
+      "status": "PASS",
+      "evidence": "qa-report.json: sin JS 9 secciones; video abortado → poster; reduced-motion: sin clase motion, 4/4 pasos visibles, umbral abierto"
+    },
+    {
+      "name": "cross-browser",
+      "status": "NOT_RUN",
+      "evidence": "Solo Chrome; Safari iOS y Firefox pendientes"
+    }
+  ],
+  "limitations": [
+    "Web Vitals y FPS sin medición en dispositivo móvil real",
+    "Sin lector de pantalla real",
+    "Safari/Firefox no probados (riesgo: sticky + svh en iOS)",
+    "Contenido de la firma por confirmar"
+  ]
+}
